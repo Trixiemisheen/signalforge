@@ -12,8 +12,8 @@ SignalForge watches the internet, scores what matters, and alerts you before eve
 
 ```bash
 # Clone the repository
-git clone <your-repo-url>
-cd SignalForge
+git clone https://github.com/Trixiemisheen/signalforge.git
+cd signalforge
 
 # Create virtual environment
 python -m venv .venv
@@ -323,7 +323,7 @@ Contributions welcome! Please:
 
 ## 📝 License
 
-MIT License - see LICENSE file for details
+GNU General Public License v3.0 - see LICENCE file for details
 
 ---
 
